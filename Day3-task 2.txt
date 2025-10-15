@@ -1,0 +1,3 @@
+Day3 task 2 
+
+Add existing 2 users to group
